@@ -46,9 +46,13 @@ With a single click, the extension:
 
 ## Demo
 
-Demo recording and dashboard screenshots will be added.
+### One-Click Job Saving
+
+![Job Tracker Demo](assets/jt_demo.gif)
+
 
 ## System Architecture
+
 
 ```mermaid
 flowchart TD
